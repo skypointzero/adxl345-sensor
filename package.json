@@ -1,6 +1,6 @@
 {
   "name": "adxl345-sensor",
-  "version": "0.0.8",
+  "version": "0.0.9",
   "description": "A Node.js I2C module for the Analog Devices ADXL345 three-axis digital accelerometer",
   "main": "ADXL345.js",
   "scripts": {
@@ -8,7 +8,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/skylarstein/adxl345-sensor.git"
+    "url": "git+https://github.com/skypointzero/adxl345-sensor.git"
   },
   "keywords": [
     "ADXL345",
@@ -23,9 +23,9 @@
   "author": "Skylar Stein",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/skylarstein/adxl345-sensor/issues"
+    "url": "https://github.com/skypointzero/adxl345-sensor/issues"
   },
-  "homepage": "https://github.com/skylarstein/adxl345-sensor#readme",
+  "homepage": "https://github.com/skypointzero/adxl345-sensor#readme",
   "dependencies": {
     "i2c-bus": "^1.1.2"
   },
